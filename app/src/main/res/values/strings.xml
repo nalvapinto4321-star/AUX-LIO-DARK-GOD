@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Painel JJ</string>
+    <string name="brand_subtitle">PAINEL FLUTUANTE • 2026</string>
+    <string name="btn_power_on">LIGAR</string>
+    <string name="btn_power_off">DESLIGAR</string>
+    <string name="perm_overlay_title">Permissão de Sobreposição</string>
+    <string name="perm_overlay_desc">Para mostrar o ícone flutuante JJ por cima dos seus jogos e apps, ative a permissão \"Sobrepor a outros apps\".</string>
+    <string name="perm_overlay_grant">ATIVAR SOBREPOSIÇÃO</string>
+    <string name="perm_overlay_granted">Sobreposição ativa</string>
+    <string name="perm_dnd_label">Não Perturbe</string>
+    <string name="perm_notif_label">Alertas</string>
+    <string name="status_panel_on">FLUTUANTE ATIVO</string>
+    <string name="status_panel_off">PAINEL DESLIGADO</string>
+    <string name="cd_jj_logo">Ícone Painel JJ</string>
+</resources>

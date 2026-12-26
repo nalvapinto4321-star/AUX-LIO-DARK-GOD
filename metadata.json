@@ -1,0 +1,6 @@
+{
+  "name": "Painel JJ",
+  "description": "Painel flutuante futurista sobreposto aos apps com 60 FPS, 120 FPS, Otimização Turbo, Limpeza e Não Perturbe reais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

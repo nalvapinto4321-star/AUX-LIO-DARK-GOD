@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cyber_obsidian">#FF07080F</color>
+    <color name="cyber_surface">#FF0E101A</color>
+    <color name="cyber_surface_elevated">#FF151828</color>
+    <color name="cyber_surface_high">#FF1C2034</color>
+    <color name="cyber_outline">#FF2D334F</color>
+
+    <color name="neon_cyan">#FF00F0FF</color>
+    <color name="neon_red">#FFFF2A5F</color>
+    <color name="neon_purple">#FF9D4EDD</color>
+    <color name="neon_green">#FF10E88A</color>
+    <color name="neon_amber">#FFFFB830</color>
+
+    <color name="cyber_text_primary">#FFF2F5FF</color>
+    <color name="cyber_text_secondary">#FF9BA4C2</color>
+    <color name="cyber_text_muted">#FF6C7494</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
